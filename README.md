@@ -12,6 +12,8 @@ Simple python tool for single byte xor decryption of hex string in capture the f
 ## How to Run
 1. Ensure Python 3 is installed.
 2. Run the script from your terminal or Python environment:
-3. 
-python3 Xor_hex_decrypt.py
+3. python3 Xor_hex_decrypt.py
+   
 ![Mission 04 XOR Decryption Proof](Screenshot_20261211-073049.jpg)
+
+the image doesn't show the flag astuEC{xor_need_a_key} because i run the code on my phone and the console space wasn't enough to take the ciphertext in one line.
