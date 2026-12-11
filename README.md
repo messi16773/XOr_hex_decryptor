@@ -14,3 +14,4 @@ Simple python tool for single byte xor decryption of hex string in capture the f
 2. Run the script from your terminal or Python environment:
 3. 
 python3 Xor_hex_decrypt.py
+
